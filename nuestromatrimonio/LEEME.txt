@@ -1,0 +1,7 @@
+INVITACIÓN DE JUAN ANTONIO Y ADRIANA — V24
+
+Abre index.html manteniendo la carpeta assets al lado.
+Si quieres un único archivo sin dependencias de imágenes, usa invitacion_interactiva_v24.html (fuera del ZIP).
+Google Maps y SurveyMars necesitan internet.
+Fecha: 28 de noviembre de 2026 — 5:00 p. m. (Lima).
+Confirmación: SurveyMars, encuesta ydp8xfizl.

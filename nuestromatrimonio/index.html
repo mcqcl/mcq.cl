@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f3e9">
+  <meta name="description" content="Juan Antonio y Adriana se casan el 28 de noviembre de 2026. Acompáñanos a celebrar nuestro amor.">
+  <meta property="og:title" content="¡Nos casamos! — Juan Antonio y Adriana">
+  <meta property="og:description" content="28 de noviembre de 2026 · 5:00 p. m. · Carapongo, Lurigancho-Chosica">
+  <title>Nuestra boda | Juan Antonio & Adriana</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+
+:root{--paper:#fcf8f0;--cream:#f7f0e6;--ivory:#fffdf8;--ink:#352a23;--muted:#766657;--gold:#a5824c;--line:#d9c7a6;--serif:'Cormorant Garamond',Georgia,serif;--script:'Great Vibes','Brush Script MT',cursive;--sans:'DM Sans',Arial,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:#f6f0e7;-webkit-font-smoothing:antialiased}
+body.modal-open{overflow:hidden}body::before,body::after{pointer-events:none}
+::selection{background:#e5d2ad;color:#38281e}
+a{color:inherit}button,input{font:inherit}button{cursor:pointer}button,a{-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible,iframe:focus-visible{outline:2px solid #aa8554;outline-offset:3px}
+[hidden]{display:none!important}
+svg.bi{display:inline-block;width:1em;height:1em;fill:currentColor;vertical-align:-.15em;flex:none}
+.icon-sprite{position:absolute;width:0;height:0;overflow:hidden}
+.page{width:100%;max-width:440px;margin:0 auto;position:relative;isolation:isolate;overflow:hidden;background:var(--paper)}
+.wrapper{width:100%;max-width:none;margin:0 auto}
+.eyebrow{font:700 10px/1.55 var(--sans);letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+.ornament{display:flex;align-items:center;justify-content:center;gap:13px;color:#b18c57;margin:14px auto}
+.ornament::before,.ornament::after{content:"";height:1px;width:62px;background:linear-gradient(90deg,transparent,#c7ad81)}
+.ornament::after{transform:rotate(180deg)}
+.ornament svg.bi{font-size:15px}
+.botanical-art{display:block;width:100%;max-width:440px;height:auto;overflow:visible;margin:0 auto;fill:none;flex:none}
+.hero{background:linear-gradient(180deg,#f6f0e7 0%,var(--ivory) 33%,#fcf8f0 100%);padding:0 25px 50px;position:relative;text-align:center}
+.hero::before{content:"";pointer-events:none;position:absolute;inset:15px 14px 15px;border:1px solid rgba(188,154,104,.32);border-radius:120px 120px 4px 4px/75px 75px 4px 4px}
+.botanical-art--header{position:relative;width:calc(100% + 50px);max-width:none;margin-left:-25px;height:auto;max-height:142px}
+.hero-content{position:relative;z-index:1;padding:0 8px}
+.hero-script{font:400 53px/1.06 var(--script);color:#97723d;margin:7px 0 7px}
+.hero-names{font:italic 500 47px/.99 var(--serif);letter-spacing:-.027em;margin:13px 0 13px}
+.hero-names span{display:block}.hero-names .given-name{display:block}
+.hero-names .hero-surname{font-size:.49em;letter-spacing:.005em;line-height:1.13;margin:3px 0 5px;font-weight:500}
+.hero-names .hero-amp{font:400 36px/1 var(--script);color:var(--gold);padding:8px 0 6px;letter-spacing:0}
+.hero-phrase{font:italic 21px/1.31 var(--serif);max-width:345px;color:#59493e;margin:19px auto}
+.hero-date{font:500 27px/1.12 var(--serif);margin:15px auto 0}
+.hero-date strong{display:block;font-weight:600}
+.hero-date span{display:block;font:700 12px/1.8 var(--sans);color:#806540;letter-spacing:.09em;margin:5px 0 0}
+.hero-scroll-cue{pointer-events:none;user-select:none;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;color:#96794f;font:700 9px/1.4 var(--sans);letter-spacing:.17em;text-transform:uppercase;margin:23px auto 0}
+.hero-scroll-cue svg.bi{font-size:20px;animation:floatArrow 2.7s ease-in-out infinite}
+@keyframes floatArrow{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+.section-title{font:500 46px/1 var(--serif);letter-spacing:-.035em;margin:8px 0 10px}
+.section-description{font:italic 21px/1.3 var(--serif);color:#6c5a48;margin:0}
+.countdown-section{padding:60px 24px 64px;text-align:center;background:var(--cream)}
+.countdown-section .section-title{font-size:42px}
+.countdown-status{font:italic 19px/1.3 var(--serif);color:#7a6856;margin:8px 0 0;min-height:22px}
+.counter{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:30px 0 0}
+.counter-item{background:#fffaf3;border:1px solid #dfcda9;padding:15px 2px 11px;min-width:0}
+.counter-value{display:block;font:500 39px/1 var(--serif);font-variant-numeric:tabular-nums}
+.counter-label{display:block;margin-top:9px;font:700 8px/1.2 var(--sans);color:#866b48;text-transform:uppercase;letter-spacing:.04em}
+.floral-divider{height:62px;display:grid;place-items:center;background:linear-gradient(180deg,#f7f0e6,#fffaf3)}
+.floral-divider--two{background:linear-gradient(180deg,#fffaf3,#f8f2e9)}
+.divider-ornament{width:220px;display:flex;align-items:center;justify-content:center;gap:14px;color:#b48c57}
+.divider-ornament::before,.divider-ornament::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,#c9ad81)}
+.divider-ornament::after{transform:rotate(180deg)}
+.divider-ornament svg.bi{font-size:14px}
+.details-section{padding:53px 22px 58px;text-align:center;background:#fffaf3}
+.details-section .section-title{font-size:45px}
+.details-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:27px auto 13px}
+.detail-card{background:var(--ivory);border:1px solid #d7c29c;padding:18px 7px 16px;min-width:0}
+.detail-heading{display:flex;align-items:center;justify-content:center;gap:7px;margin:0 0 8px;color:#96703e}
+.detail-heading svg.bi{font-size:15px}
+.detail-eyebrow{font:700 10px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase}
+.detail-big{font:500 29px/1.09 var(--serif);white-space:normal;margin:0}
+.detail-small{font:500 15px/1.2 var(--serif);color:#796756;margin:6px auto 0}
+.venue{background:var(--ivory);padding:31px 17px 24px;border:1px solid #d7c29c;position:relative;margin:0 auto}
+.venue-name{font:500 42px/1.04 var(--serif);margin:8px auto 3px}
+.venue-kind{font:italic 18px/1.3 var(--serif);color:#8b765b;margin:0 0 12px}
+.venue-address{font:500 20px/1.36 var(--serif);color:#685748;margin:0 auto 22px}
+.venue-note{display:block;font-style:italic;font-size:17px;margin-top:5px}
+.map-embed{width:100%;height:245px;margin:0 auto 14px;border:1px solid #d3bf9e;overflow:hidden;background:#e7dfd1;border-radius:10px}
+.map-embed iframe{width:100%;height:100%;display:block;border:0}
+.venue-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0}
+.btn{border:1px solid #ac8953;border-radius:999px;min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 14px;font:700 11px/1.2 var(--sans);letter-spacing:.045em;text-transform:uppercase;text-align:center;text-decoration:none;transition:background .2s ease,color .2s ease}
+.btn-gold{color:#fffdf8;background:#9e7b48}.btn-gold:hover{background:#856338}
+.btn-outline{background:transparent;color:#675137}.btn-outline:hover{background:#f1e8d8}
+.venue-actions .btn{padding-inline:8px}.venue-actions svg.bi{font-size:15px}
+.calendar-text{display:flex;align-items:center;justify-content:center;gap:7px;min-height:42px;padding:8px 2px;margin:13px auto 0;border:0;background:transparent;color:#8e704b;text-decoration:underline;text-underline-offset:4px;font:600 12px/1.3 var(--sans)}
+.muted-note{font:400 11px/1.5 var(--sans);color:#8c7b66;margin:10px auto 0}
+.rsvp-section{text-align:center;padding:61px 28px 74px;background:#f8f2e9}
+.rsvp-copy .section-title{font-size:47px}
+.rsvp-compact-action{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;margin:24px auto 0}
+.rsvp-compact-action .btn{min-width:210px}
+.rsvp-compact-action span{font-size:11px;color:#857362}
+.footer{text-align:center;padding:65px 25px 0;background:linear-gradient(180deg,#fbf7f0,#f5ecdf);position:relative}
+.footer-inner{position:relative;z-index:1}
+.footer-foreword{font:700 10px/1.4 var(--sans);letter-spacing:.23em;text-transform:uppercase;color:#9a7b51}
+.footer-names{font:400 58px/1.1 var(--script);color:#926d3b;margin:15px auto 9px}
+.footer-join{font-size:.55em;color:var(--gold);padding-inline:3px}
+.footer .ornament{margin:14px auto}
+.footer-date{font:500 25px/1.2 var(--serif);letter-spacing:.04em;margin:8px 0}
+.footer-thanks{font:italic 20px/1.25 var(--serif);margin:12px auto}
+.footer-replay{border:0;background:none;text-decoration:underline;text-underline-offset:4px;color:#967449;display:flex;align-items:center;gap:8px;justify-content:center;min-height:40px;margin:13px auto 0;font:600 12px/1.4 var(--sans)}
+.footer-bloom{width:calc(100% + 50px);margin:25px 0 0 -25px;overflow:hidden;line-height:0}
+.botanical-art--footer{transform:rotate(180deg);transform-origin:center center;max-width:none;width:100%;display:block}
+.mobile-cta{display:none}
+@media(max-width:720px){
+ .mobile-cta{position:fixed;bottom:0;left:0;right:0;z-index:25;transform:translateY(110%);transition:transform .2s ease;display:block;visibility:hidden;background:#fcf8f0;padding:9px 16px calc(9px + env(safe-area-inset-bottom));border-top:1px solid #e4d5bb}
+ .mobile-cta.visible{visibility:visible;transform:translateY(0)}
+ .mobile-cta .btn{width:100%}
+}
+.reveal{opacity:1;transform:none}
+.rsvp-modal{position:fixed;inset:0;background:rgba(31,24,17,.78);z-index:120;display:flex;align-items:center;justify-content:center;padding:12px;overscroll-behavior:contain}
+.rsvp-modal-panel{position:relative;width:min(100%,520px);max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain;background:#fffaf2;border:1px solid #d0b48a;box-shadow:0 20px 55px rgba(25,18,9,.25)}
+.rsvp-modal-close{position:absolute;right:13px;top:12px;z-index:2;background:#fffaf2;color:#6c5236;border:1px solid #d7c3a2;width:39px;height:39px;border-radius:50%;display:grid;place-items:center}
+.rsvp-modal-close svg.bi{font-size:16px}
+.rsvp-modal-head--survey{text-align:center;padding:35px 50px 9px}
+.survey-heading-icon{display:block;width:27px!important;height:27px!important;margin:0 auto;color:#a7834e}
+.rsvp-modal-head h2{font:500 38px/1.05 var(--serif);margin:11px auto 6px}
+.rsvp-modal-head p{font:italic 19px/1.28 var(--serif);color:#76614b;margin:0 auto}
+.survey-shell{padding:8px 10px 22px}
+#surveyMarsFrame{display:block;width:100%;height:min(470px,62dvh);min-height:300px;border:0;background:#fffaf2}
+.survey-footnote{font-size:10px;line-height:1.45;color:#87735d;text-align:center;margin:9px 0 0}
+@media(min-width:721px){
+ html,body{max-width:100%;overflow-x:clip}
+ body{padding:34px 20px 46px;position:relative;background:radial-gradient(ellipse at 50% 25%,#e6d5bb 0%,#f0e5d4 43%,#d8c6ae 100%)}
+ body::before,body::after{content:"";position:fixed;width:min(100vw,1000px);height:420px;left:50%;transform:translateX(-50%);z-index:-1;opacity:.6;filter:blur(70px);border-radius:50%;background:radial-gradient(circle,#d8b989 0%,#ede3d4 40%,transparent 70%)}
+ body::before{top:-150px}body::after{bottom:-190px}
+ .page{border-radius:14px;box-shadow:0 32px 90px rgba(83,63,35,.23),0 0 0 1px rgba(172,137,87,.35)}
+ .mobile-cta{display:none!important}
+}
+@media(max-width:360px){
+ .hero{padding-inline:17px}.botanical-art--header{width:calc(100% + 34px);margin-left:-17px}
+ .hero-names{font-size:42px}.hero-script{font-size:49px}.hero-phrase{font-size:19px}
+ .counter{gap:5px}.counter-value{font-size:35px}.counter-label{font-size:7px}
+ .details-section{padding-inline:15px}.detail-big{font-size:26px}.venue{padding-inline:12px}.btn{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+
+/* V22 — flores y filigrana extraídas de la referencia suministrada. */
+.reference-florals{display:block;height:auto;max-width:none;object-fit:contain;pointer-events:none;user-select:none}
+.hero{background:#f9f6ed;padding:0 25px 50px}
+.hero::before{display:none!important}
+.reference-florals--header{position:relative;width:calc(100% + 50px);margin:0 0 22px -25px}
+.hero-content{padding:0 8px}
+.footer{background:#f9f6ed;padding-bottom:0}
+.footer-bloom{width:calc(100% + 50px);margin:35px 0 0 -25px;overflow:visible;line-height:0}
+.reference-florals--footer{width:100%;margin:0 auto}
+@media (min-width:721px){
+  body{background:#e7dccb;padding:26px 18px 40px}
+  body::before,body::after{
+    content:"";position:fixed;left:50%;transform:translateX(-50%);z-index:-1;
+    width:min(100vw,1200px);pointer-events:none;border-radius:0;
+    background-repeat:no-repeat;background-position:center;background-size:850px auto;
+    opacity:.44;filter:blur(48px);
+  }
+  body::before{top:-50px;height:380px;background-image:url('assets/flores-v28-header.webp')}
+  body::after{bottom:-75px;height:340px;background-image:url('assets/flores-v28-footer.webp')}
+  .page{width:min(100%,440px);max-width:440px;background:#f9f6ed;box-shadow:0 24px 75px rgba(92,61,26,.23);border:1px solid #dac4a2}
+}
+@media(max-width:720px){
+  body{background:#f9f6ed;padding:0}
+  .reference-florals--header{margin-bottom:20px}
+  .footer-bloom{margin-top:30px}
+}
+
+/* V24 — corrección estable de flores y contador; retoques de jerarquía. */
+.hero,.footer{overflow:hidden}
+.reference-florals--header,.reference-florals--footer{display:block;visibility:visible;opacity:1;object-fit:contain;pointer-events:none;user-select:none}
+.hero-content,.footer-inner{max-width:360px;margin-inline:auto}
+.countdown-section .wrapper,.details-section .wrapper,.rsvp-section .wrapper{max-width:368px;margin-inline:auto}
+.counter{gap:8px;margin-top:25px}
+.counter-item{border-radius:12px;padding:13px 2px 10px;background:#fffcf6;border-color:#e1d1b5}
+.details-grid{gap:11px}
+.detail-card{border-radius:12px;padding:17px 7px 15px}
+.venue{border-radius:14px;padding:27px 16px 22px}
+.map-embed{border-radius:12px}
+.venue-actions{gap:10px}
+.footer-bloom{line-height:0;overflow:visible}
+.footer .reference-florals--footer{width:100%;max-width:none;height:auto;mix-blend-mode:normal}
+@media(min-width:721px){
+  .hero-content,.footer-inner,.countdown-section .wrapper,.details-section .wrapper,.rsvp-section .wrapper{max-width:360px}
+}
+
+
+/* La ilustración del pie es un elemento directo, sin caja floral separada. */
+.footer .reference-florals--footer{width:calc(100% + 50px);height:auto;margin:33px 0 0 -25px}
+@media(max-width:720px){.footer .reference-florals--footer{margin-top:30px}}
+
+
+/* V26 · Flores frondosas originales, sin contenedores ni recortes, con tamaño constante. */
+.hero{background:#faf7f0;padding:0 25px 52px!important;overflow:hidden}
+.hero::before{display:none!important}
+.reference-florals--header{
+  display:block!important;position:relative!important;width:calc(100% + 50px)!important;
+  height:auto!important;max-width:none!important;max-height:none!important;
+  margin:0 0 26px -25px!important;object-fit:contain!important;
+  transform:none!important;filter:none!important;
+}
+.hero-content{position:relative;z-index:2;max-width:362px;margin:0 auto}
+.footer{background:#faf7f0;padding:65px 25px 0!important;overflow:hidden}
+.footer .reference-florals--footer{
+  display:block!important;width:calc(100% + 50px)!important;max-width:none!important;
+  height:auto!important;position:relative!important;transform:none!important;
+  margin:30px 0 0 -25px!important;object-fit:contain!important;filter:none!important;
+}
+@media(min-width:721px){
+  .page{width:min(100%,440px);max-width:440px}
+  body{background:#eae1d5}
+  body::before{background-image:url('assets/flores-v28-header.webp')!important;background-position:center top!important;background-size:900px auto!important;opacity:.34!important;filter:blur(48px)!important}
+  body::after{background-image:url('assets/flores-v28-footer.webp')!important;background-position:center bottom!important;background-size:900px auto!important;opacity:.25!important;filter:blur(48px)!important}
+}
+@media(max-width:720px){
+  .reference-florals--header{margin-bottom:24px!important}
+  .footer .reference-florals--footer{margin-top:26px!important}
+}
+
+
+/* V28: floral colorido, imágenes transparentes ligeras y proporciones consistentes */
+.hero,.footer{isolation:isolate}
+.reference-florals--header,.footer .reference-florals--footer{max-width:none!important;object-fit:contain!important}
+@media(min-width:721px){
+  .page{width:min(100%,440px)!important;max-width:440px!important;overflow:hidden}
+  body::before{background-image:url('assets/flores-v28-header.webp')!important}
+  body::after{background-image:url('assets/flores-v28-footer.webp')!important}
+}
+
+/* V29 · UX sobrio: contador preciso, gestos claros, sin efectos pesados. */
+.reading-progress{position:fixed;top:0;left:50%;transform:translateX(-50%);width:min(100%,440px);height:3px;z-index:95;pointer-events:none;background:rgba(169,133,78,.12)}
+.reading-progress span{display:block;width:100%;height:100%;background:linear-gradient(90deg,#947041,#e4b975);transform:scaleX(0);transform-origin:left center;will-change:transform}
+.countdown-section{padding:58px 23px 54px;background:linear-gradient(180deg,#f7f0e6,#f5ebdd 72%,#f7f0e6);}
+.countdown-section .section-title{margin-bottom:7px}
+.countdown-status{font-size:19px;min-height:24px;margin-top:3px}
+.counter{gap:8px;margin:23px 0 0}
+.counter-item{min-width:0;min-height:90px;position:relative;border:1px solid #ddc7a5;border-radius:16px;padding:15px 2px 11px;background:linear-gradient(165deg,#fffcf6,#f9f1e5);box-shadow:0 6px 20px rgba(113,84,44,.07);overflow:hidden}
+.counter-item:first-child{background:linear-gradient(155deg,#fffdf9,#f5e8d6);border-color:#cbaa76}
+.counter-value{display:block;font:500 clamp(35px,9.2vw,44px)/1 var(--serif);font-variant-numeric:tabular-nums;letter-spacing:-.035em;color:#553e2d;min-height:44px}
+.counter-item:last-child .counter-value{color:#947043}
+.counter-label{margin-top:7px;letter-spacing:.055em;font-size:9px;color:#8b6b43}
+.counter-value.is-ticking{animation:digitChange .42s ease-out both}
+@keyframes digitChange{0%{opacity:.52;transform:translateY(3px)}100%{opacity:1;transform:translateY(0)}}
+.counter-footnote{font:500 11px/1.5 var(--sans);color:#876e51;margin:16px auto 0;letter-spacing:.005em}
+.countdown-section.is-celebrating .counter-item{background:#f1e1c8;border-color:#d8b884}
+.countdown-section.is-celebrating .counter-footnote{display:none}
+.details-section{padding-top:49px}
+.detail-card{border-radius:15px;box-shadow:0 6px 18px rgba(113,84,44,.04)}
+.venue{border-radius:15px;box-shadow:0 8px 28px rgba(113,84,44,.05)}
+.venue-actions .btn,.rsvp-open,.mobile-cta .btn{transition:background .2s,color .2s,transform .2s,box-shadow .2s}
+.venue-actions .btn:hover,.rsvp-open:hover{transform:translateY(-2px);box-shadow:0 7px 17px rgba(119,93,52,.12)}
+.venue-actions .btn:active,.rsvp-open:active,.mobile-cta .btn:active{transform:scale(.98)}
+.copy-address{display:flex;align-items:center;justify-content:center;gap:8px;min-height:42px;margin:11px auto 0;border:1px solid #dac39e;color:#765735;background:#fcf7ee;border-radius:999px;padding:9px 19px;font:600 11px/1.3 var(--sans);letter-spacing:.025em;transition:background .2s,color .2s}
+.copy-address:hover{background:#f3e8d7;color:#563e26}
+.copy-address:active{transform:scale(.98)}
+.copy-address svg.bi{font-size:15px}
+.copy-feedback{margin:5px auto 0;font:500 11px/1.4 var(--sans);min-height:0;color:#735d3f}
+.copy-feedback:empty{display:none}
+.calendar-text{margin-top:8px}
+.reveal.is-in-view{animation:contentEnter .52s ease-out both}
+@keyframes contentEnter{from{opacity:.65;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+.rsvp-modal-panel{border-radius:16px;animation:dialogOpen .24s cubic-bezier(.19,1,.22,1) both}
+@keyframes dialogOpen{from{opacity:.75;transform:translateY(9px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+.rsvp-modal-close:hover{background:#efe1ca}
+@media(max-width:360px){.counter{gap:5px}.counter-item{min-height:83px;padding:13px 1px 9px}.counter-value{font-size:34px;min-height:35px}.counter-label{font-size:8px}.counter-footnote{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.counter-value.is-ticking,.reveal.is-in-view,.rsvp-modal-panel{animation:none!important}.venue-actions .btn:hover,.rsvp-open:hover{transform:none}.reading-progress span{will-change:auto}}
+
+/* V30 · Papel damasco tradicional: un patrón vectorial original, nunca la imagen con marca de agua. */
+:root{
+  --damasco:url('assets/papel-damasco.svg');
+  --papel-grano:url('assets/grano-papel.svg');
+}
+/* Fondo continuo a escala de papel. Las imágenes botánicas quedan por encima. */
+.page{background-color:#f9f6ed}
+.hero{
+  background-color:#faf7f1!important;
+  background-image:
+    radial-gradient(ellipse 75% 57% at 50% 68%,rgba(255,253,248,.86) 0%,rgba(255,253,248,.63) 65%,transparent 100%),
+    var(--papel-grano),var(--damasco)!important;
+  background-size:100% 100%,160px 160px,194px 228px!important;
+  background-repeat:no-repeat,repeat,repeat!important;
+  background-position:center,center,center top!important;
+}
+.countdown-section{
+  background-color:#f6f0e6!important;
+  background-image:
+    radial-gradient(ellipse 80% 85% at center,rgba(250,246,239,.77),rgba(250,246,239,.42) 73%,transparent),
+    var(--papel-grano),var(--damasco)!important;
+  background-repeat:no-repeat,repeat,repeat!important;
+  background-size:100% 100%,160px 160px,194px 228px!important;
+  background-position:center,center,center top!important;
+}
+.details-section{
+  background-color:#fdf9f2!important;
+  background-image:
+    radial-gradient(ellipse 76% 78% at center,rgba(255,253,249,.78),rgba(255,253,249,.43) 75%,transparent),
+    var(--papel-grano),var(--damasco)!important;
+  background-repeat:no-repeat,repeat,repeat!important;
+  background-size:100% 100%,160px 160px,194px 228px!important;
+}
+.rsvp-section{
+  background-color:#f8f2e9!important;
+  background-image:
+    radial-gradient(ellipse at center,rgba(255,252,246,.82) 0%,rgba(255,252,246,.46) 70%,transparent),
+    var(--papel-grano),var(--damasco)!important;
+  background-repeat:no-repeat,repeat,repeat!important;
+  background-size:100% 100%,160px 160px,194px 228px!important;
+}
+.footer{
+  background-color:#f9f6ed!important;
+  background-image:
+    radial-gradient(ellipse 80% 63% at 50% 34%,rgba(255,253,248,.81) 0%,rgba(255,253,248,.55) 70%,transparent),
+    var(--papel-grano),var(--damasco)!important;
+  background-repeat:no-repeat,repeat,repeat!important;
+  background-size:100% 100%,160px 160px,194px 228px!important;
+  background-position:center,center,center top!important;
+}
+.floral-divider,.floral-divider--two{
+  background-color:#f9f5ec!important;
+  background-image:var(--papel-grano),var(--damasco)!important;
+  background-size:160px 160px,194px 228px!important;
+  background-repeat:repeat!important;
+}
+/* Tarjetas y botones sobre papel claro opaco: la textura nunca compite con los valores. */
+.counter-item,.detail-card,.venue{background-clip:padding-box}
+/* Menos contraste del damasco en móviles pequeños. */
+@media(max-width:360px){
+ .hero,.countdown-section,.details-section,.rsvp-section,.footer,.floral-divider,.floral-divider--two{
+  background-size:100% 100%,160px 160px,172px 202px!important;
+ }
+}
+
+</style>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true" width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden"><symbol id="bi-arrow-down-short" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8 4a.5.5 0 0 1 .5.5v5.793l2.146-2.147a.5.5 0 0 1 .708.708l-3 3a.5.5 0 0 1-.708 0l-3-3a.5.5 0 1 1 .708-.708L7.5 10.293V4.5A.5.5 0 0 1 8 4"/></symbol><symbol id="bi-calendar-event" viewBox="0 0 16 16"><path d="M11 6.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5z"/><path d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z"/></symbol><symbol id="bi-calendar-plus" viewBox="0 0 16 16"><path d="M8 7a.5.5 0 0 1 .5.5V9H10a.5.5 0 0 1 0 1H8.5v1.5a.5.5 0 0 1-1 0V10H6a.5.5 0 0 1 0-1h1.5V7.5A.5.5 0 0 1 8 7"/><path d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 1 0M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z"/></symbol><symbol id="bi-check2-circle" viewBox="0 0 16 16"><path d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0"/><path d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0z"/></symbol><symbol id="bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></symbol><symbol id="bi-clipboard" viewBox="0 0 16 16"><path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1z"/><path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0z"/></symbol><symbol id="bi-clock" viewBox="0 0 16 16"><path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z"/><path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0"/></symbol><symbol id="bi-envelope-heart" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l3.235 1.94a2.8 2.8 0 0 0-.233 1.027L1 5.384v5.721l3.453-2.124q.219.416.55.835l-3.97 2.443A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741l-3.968-2.442q.33-.421.55-.836L15 11.105V5.383l-3.002 1.801a2.8 2.8 0 0 0-.233-1.026L15 4.217V4a1 1 0 0 0-1-1zm6 2.993c1.664-1.711 5.825 1.283 0 5.132-5.825-3.85-1.664-6.843 0-5.132"/></symbol><symbol id="bi-envelope-open" viewBox="0 0 16 16"><path d="M8.47 1.318a1 1 0 0 0-.94 0l-6 3.2A1 1 0 0 0 1 5.4v.817l5.75 3.45L8 8.917l1.25.75L15 6.217V5.4a1 1 0 0 0-.53-.882zM15 7.383l-4.778 2.867L15 13.117zm-.035 6.88L8 10.082l-6.965 4.18A1 1 0 0 0 2 15h12a1 1 0 0 0 .965-.738ZM1 13.116l4.778-2.867L1 7.383v5.734ZM7.059.435a2 2 0 0 1 1.882 0l6 3.2A2 2 0 0 1 16 5.4V14a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V5.4a2 2 0 0 1 1.059-1.765z"/></symbol><symbol id="bi-geo-alt-fill" viewBox="0 0 16 16"><path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6"/></symbol><symbol id="bi-heart" viewBox="0 0 16 16"><path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/></symbol><symbol id="bi-signpost-2" viewBox="0 0 16 16"><path d="M7 1.414V2H2a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h5v1H2.5a1 1 0 0 0-.8.4L.725 8.7a.5.5 0 0 0 0 .6l.975 1.3a1 1 0 0 0 .8.4H7v5h2v-5h5a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1H9V6h4.5a1 1 0 0 0 .8-.4l.975-1.3a.5.5 0 0 0 0-.6L14.3 2.4a1 1 0 0 0-.8-.4H9v-.586a1 1 0 0 0-2 0M13.5 3l.75 1-.75 1H2V3zm.5 5v2H2.5l-.75-1 .75-1z"/></symbol><symbol id="bi-stars" viewBox="0 0 16 16"><path d="M7.657 6.247c.11-.33.576-.33.686 0l.645 1.937a2.89 2.89 0 0 0 1.829 1.828l1.936.645c.33.11.33.576 0 .686l-1.937.645a2.89 2.89 0 0 0-1.828 1.829l-.645 1.936a.361.361 0 0 1-.686 0l-.645-1.937a2.89 2.89 0 0 0-1.828-1.828l-1.937-.645a.361.361 0 0 1 0-.686l1.937-.645a2.89 2.89 0 0 0 1.828-1.828zM3.794 1.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387A1.73 1.73 0 0 0 4.593 5.69l-.387 1.162a.217.217 0 0 1-.412 0L3.407 5.69A1.73 1.73 0 0 0 2.31 4.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387A1.73 1.73 0 0 0 3.407 2.31zM10.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.16 1.16 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.16 1.16 0 0 0-.732-.732L9.1 2.137a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732z"/></symbol><symbol id="bi-whatsapp" viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></symbol><symbol id="bi-x-lg" viewBox="0 0 16 16"><path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z"/></symbol></svg>
+
+  <div class="reading-progress" aria-hidden="true"><span id="readingProgressBar"></span></div>
+
+  <div class="page" id="page">
+    <main>
+      <section class="hero" aria-labelledby="heroNames">
+        <img class="reference-florals reference-florals--header" src="assets/flores-v28-header.webp" width="2172" height="710" decoding="async" fetchpriority="high" alt="" aria-hidden="true">
+        <div class="hero-content">
+          <div class="eyebrow" id="personalMessage">Con inmensa alegría</div>
+          <p class="hero-script" id="heroTitle">¡Nos casamos!</p>
+          <div class="ornament" aria-hidden="true"><svg class="bi bi-heart" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#bi-heart"></use></svg></div>
+          <h1 class="hero-names" id="heroNames"><span class="given-name">Juan Antonio</span><span class="hero-surname">Canales Quintanilla</span><span class="hero-amp">y</span><span class="given-name">Adriana del Pilar</span><span class="hero-surname">Yarasca Palacin</span></h1>
+          <p class="hero-phrase">Desde que nos conocimos y hablamos, supimos que queríamos estar juntos en cada paso que dimos.</p>
+          <p class="hero-date"><strong>Sábado 28 de noviembre</strong><span>2026 · 5:00 p. m.</span></p>
+          <div class="hero-scroll-cue" aria-hidden="true"><span>Desliza para más detalles</span><svg class="bi bi-chevron-down" viewBox="0 0 16 16" focusable="false"><use href="#bi-chevron-down"></use></svg></div>
+        </div>
+      </section>
+
+      <section class="countdown-section" id="cuenta" aria-labelledby="countdownTitle">
+
+        <div class="wrapper reveal">
+          <div class="eyebrow">La cuenta regresiva</div>
+          <h2 class="section-title" id="countdownTitle">Cada día más cerca</h2>
+          <p class="countdown-status" id="countdownStatus">Para nuestro gran día</p>
+          <div class="counter" role="timer" aria-label="Cuenta regresiva para el matrimonio" aria-live="off">
+            <div class="counter-item"><span class="counter-value" id="days">00</span><span class="counter-label">Días</span></div>
+            <div class="counter-item"><span class="counter-value" id="hours">00</span><span class="counter-label">Horas</span></div>
+            <div class="counter-item"><span class="counter-value" id="minutes">00</span><span class="counter-label">Minutos</span></div>
+            <div class="counter-item"><span class="counter-value" id="seconds">00</span><span class="counter-label">Segundos</span></div>
+          </div>
+          <p class="counter-footnote" id="countdownTimezone">28 de noviembre de 2026 · 5:00 p. m. · Hora de Lima</p>
+        </div>
+      </section>
+
+
+      <div class="floral-divider floral-divider--one" aria-hidden="true">
+        <div class="divider-ornament"><svg class="bi bi-heart" viewBox="0 0 16 16" focusable="false"><use href="#bi-heart"></use></svg></div>
+      </div>
+
+      <section class="details-section" id="detalles" aria-labelledby="detailsTitle">
+
+        <div class="wrapper reveal">
+          <div class="eyebrow">Toda la información</div>
+          <h2 class="section-title" id="detailsTitle">Nuestro gran día</h2>
+          <div class="details-grid" aria-label="Fecha y hora del matrimonio">
+            <div class="detail-card">
+              <div class="detail-heading"><svg class="bi bi-calendar-event detail-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#bi-calendar-event"></use></svg><span class="detail-eyebrow">Fecha</span></div>
+              <p class="detail-big">28 nov.</p>
+              <p class="detail-small">Sábado · 2026</p>
+            </div>
+            <div class="detail-card">
+              <div class="detail-heading"><svg class="bi bi-clock detail-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#bi-clock"></use></svg><span class="detail-eyebrow">Hora</span></div>
+              <p class="detail-big">5:00 p. m.</p>
+              <p class="detail-small">Inicio de la celebración</p>
+            </div>
+          </div>
+          <article class="venue" aria-labelledby="venueTitle">
+            <div class="eyebrow">Lugar de celebración</div>
+            <h3 class="venue-name" id="venueTitle">Shadai Eventos</h3>
+            <p class="venue-kind">Local campestre · Carapongo</p>
+            <p class="venue-address">Av. 24 de Septiembre, Mz. J, Lt. 8<br>Asoc. Campo Sol Carapongo · Lurigancho–Chosica<span class="venue-note">Referencia: frente al grifo Pecsa</span></p>
+            <div class="map-embed" role="region" aria-label="Mapa de Shadai Eventos">
+              <iframe id="venueMapFrame" title="Mapa interactivo de Shadai Eventos en Carapongo" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen src="https://maps.google.com/maps?q=-12.0026196%2C-76.868488&amp;hl=es&amp;z=16&amp;output=embed"></iframe>
+            </div>
+            <div class="venue-actions">
+              <a class="btn btn-gold" id="googleMapLink" href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer"><svg class="bi bi-geo-alt-fill" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#bi-geo-alt-fill"></use></svg> Google Maps</a>
+              <a class="btn btn-outline" id="wazeMapLink" href="https://www.waze.com" target="_blank" rel="noopener noreferrer"><svg class="bi bi-signpost-2" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#bi-signpost-2"></use></svg> Waze</a>
+            </div>
+            <button class="copy-address" id="copyAddressButton" type="button"><svg class="bi bi-clipboard" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#bi-clipboard"></use></svg><span>Copiar dirección</span></button>
+            <p class="copy-feedback" id="copyAddressFeedback" role="status" aria-live="polite"></p>
+            <button class="calendar-text" id="calendarButton" type="button"><svg class="bi bi-calendar-plus" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#bi-calendar-plus"></use></svg> Guardar la fecha en mi calendario</button>
+            <p class="muted-note">El mapa muestra el punto compartido. Puedes abrir Google Maps o Waze para iniciar la ruta.</p>
+          </article>
+        </div>
+      </section>
+
+
+      <div class="floral-divider floral-divider--two" aria-hidden="true">
+        <div class="divider-ornament"><svg class="bi bi-heart" viewBox="0 0 16 16" focusable="false"><use href="#bi-heart"></use></svg></div>
+      </div>
+
+      <section class="rsvp-section" id="confirmar" aria-labelledby="rsvpTitle">
+
+        <div class="wrapper reveal rsvp-compact">
+          <div class="rsvp-copy">
+            <div class="eyebrow">Confirma tu presencia</div>
+            <h2 class="section-title" id="rsvpTitle">¿Nos acompañas?</h2>
+            <p class="section-description">Nos encantará compartir este día contigo.</p>
+          </div>
+          <div class="rsvp-compact-action">
+            <button type="button" class="btn btn-gold rsvp-open" data-open-rsvp><svg class="bi bi-check2-circle" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#bi-check2-circle"></use></svg> Confirmar asistencia</button>
+            <span>Solo si asistirás al matrimonio.</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-foreword">Con todo nuestro cariño</div>
+        <div class="footer-names">Juan Antonio <span class="footer-join">y</span> Adriana</div>
+        <div class="ornament" aria-hidden="true"><svg class="bi bi-heart" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#bi-heart"></use></svg></div>
+        <p class="footer-date">28 · 11 · 2026</p>
+        <p class="footer-thanks">Gracias por formar parte de nuestra historia.</p>
+        <button class="btn-text footer-replay" id="replayButton" type="button"><svg class="bi bi-stars" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#bi-stars"></use></svg> Volver al inicio</button>
+      </div>
+      <img class="reference-florals reference-florals--footer" src="assets/flores-v28-footer.webp" width="2155" height="627" loading="eager" decoding="async" alt="" aria-hidden="true">
+    </footer>
+  </div>
+
+  <div class="mobile-cta" id="mobileCta"><button class="btn btn-gold" data-open-rsvp type="button"><svg class="bi bi-check2-circle" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#bi-check2-circle"></use></svg> Confirmar asistencia</button></div>
+
+  <div class="rsvp-modal" id="rsvpModal" role="presentation" hidden>
+    <div class="rsvp-modal-panel" id="rsvpModalDialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDescription" tabindex="-1">
+      <button type="button" class="rsvp-modal-close" id="closeRsvpModal" aria-label="Cerrar formulario"><svg class="bi bi-x-lg" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#bi-x-lg"></use></svg></button>
+      <div class="rsvp-modal-head rsvp-modal-head--survey">
+        <svg class="bi bi-heart survey-heading-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#bi-heart"></use></svg>
+        <h2 id="modalTitle">Confirma tu asistencia</h2>
+        <p id="modalDescription">Completa el formulario solo si nos acompañarás.</p>
+      </div>
+      <div class="survey-shell" id="surveyShell">
+        <iframe id="surveyMarsFrame" title="Formulario de confirmación de asistencia en SurveyMars" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" aria-label="Formulario de confirmación de asistencia"></iframe>
+        <p class="survey-footnote">El registro se realiza en SurveyMars. Si no aparece el formulario, revisa tu conexión.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+  (() => {
+    'use strict';
+    /* CONFIGURACIÓN: evento y ubicación. El formulario lo gestiona SurveyMars. */
+    const CONFIG = {
+      fechaBoda: '2026-11-28T17:00:00-05:00',
+      direccion: 'Shadai Eventos (Local Campestre), Av. 24 de Septiembre Mz J Lt 8, Asoc. Campo Sol Carapongo, Lurigancho-Chosica, Lima, Perú',
+      googleMapsUrl: 'https://www.google.com/maps/place/Shadai+Eventos/@-12.0026196,-76.868488,17z/data=!4m6!3m5!1s0x9105c3a4f13eb535:0xf6109e16f3c6969c!8m2!3d-12.0026196!4d-76.868488!16s%2Fg%2F11svlwj00w',
+      coordenadas: {lat: -12.0026196, lng: -76.868488}
+    };
+
+    const $ = (id) => document.getElementById(id);
+    const sticky = $('mobileCta');
+    const targetDate = new Date(CONFIG.fechaBoda).getTime();
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const isMobile = window.matchMedia('(max-width: 720px)');
+    let afterHero = false, rsvpVisible = false;
+    const modal = $('rsvpModal');
+    const closeModalButton = $('closeRsvpModal');
+    const surveyFrame = $('surveyMarsFrame');
+    let surveyStarted = false;
+    function loadSurvey() {
+      if (surveyStarted) return;
+      surveyStarted = true;
+      const width = Math.min(600, Math.max(280, Math.floor(surveyFrame.clientWidth || 320)));
+      const url = 'https://eu.surveymars.com/js/qembed.js?activity=ydp8xfizl&source=iframe&width=' + width;
+      // Carga tardía: el código oficial se ejecuta únicamente dentro del marco del formulario.
+      // Los fragmentos evitan cerrar el script principal del sitio accidentalmente.
+      const tag = '<scr' + 'ipt type="text/javascript" src="' + url + '"></scr' + 'ipt>';
+      surveyFrame.srcdoc = '<!doctype html><html lang="es"><head>' +
+        '<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
+        '<style>html,body{margin:0;padding:0;background:#fffaf1;overflow-x:hidden;max-width:100%}' +
+        '*,*::before,*::after{box-sizing:border-box}' +
+        'iframe{display:block;width:100%!important;max-width:100%!important;border:0;margin:0 auto}' +
+        '</style></head><body>' + tag + '</body></html>';
+    }
+    let previousFocus = null;
+    const focusableSelector = 'a[href], button:not([disabled]):not([hidden]), iframe, input:not([type="hidden"]):not([tabindex="-1"]), textarea, select, [tabindex]:not([tabindex="-1"])';
+    function openRsvp() {
+      previousFocus = document.activeElement;
+      modal.hidden = false;
+      document.body.classList.add('modal-open');
+      updateSticky();
+      loadSurvey();
+      closeModalButton.focus({preventScroll:true});
+    }
+    function closeRsvp() {
+      if (modal.hidden) return;
+      modal.hidden = true;
+      document.body.classList.remove('modal-open');
+      updateSticky();
+      if (previousFocus && previousFocus.isConnected) previousFocus.focus({preventScroll:true});
+    }
+    document.querySelectorAll('[data-open-rsvp]').forEach(button => button.addEventListener('click',openRsvp));
+    closeModalButton.addEventListener('click',closeRsvp);
+    modal.addEventListener('click', (event) => { if(event.target === modal) closeRsvp(); });
+    document.addEventListener('keydown', (event) => {
+      if (modal.hidden) return;
+      if (event.key === 'Escape') {event.preventDefault();closeRsvp();return;}
+      if (event.key !== 'Tab') return;
+      const controls = Array.from(modal.querySelectorAll(focusableSelector)).filter(el => el.getClientRects().length>0);
+      if (!controls.length) {event.preventDefault();return;}
+      const first=controls[0], last=controls[controls.length-1];
+      if (event.shiftKey && (document.activeElement===first || !modal.contains(document.activeElement))) {event.preventDefault();last.focus();}
+      else if (!event.shiftKey && document.activeElement===last) {event.preventDefault();first.focus();}
+    });
+
+    const invitee = new URLSearchParams(window.location.search).get('para');
+    if (invitee && invitee.trim()) {
+      const name = invitee.trim().slice(0, 70);
+      $('personalMessage').textContent = 'Una invitación especial para ' + name;
+    }
+
+    function updateSticky() {
+      const show = isMobile.matches && afterHero && !rsvpVisible && modal.hidden;
+      sticky.classList.toggle('visible', show);
+    }
+    if ('IntersectionObserver' in window) {
+      const heroObserver = new IntersectionObserver(([entry]) => {
+        afterHero = !entry.isIntersecting && entry.boundingClientRect.bottom <= 0;
+        updateSticky();
+      });
+      heroObserver.observe(document.querySelector('.hero'));
+      const formObserver = new IntersectionObserver(([entry]) => {
+        rsvpVisible = entry.isIntersecting;
+        updateSticky();
+      });
+      formObserver.observe($('confirmar'));
+    }
+    if (isMobile.addEventListener) isMobile.addEventListener('change', updateSticky);
+    else if (isMobile.addListener) isMobile.addListener(updateSticky);
+    $('replayButton').addEventListener('click', () => {
+      window.scrollTo({top:0, behavior: reduceMotion.matches ? 'auto' : 'smooth'});
+    });
+
+    // V29: medir contra la hora absoluta de Lima. Un temporizador corregido al reloj
+    // evita deriva si el navegador pausa pestañas o bloquea la pantalla.
+    const digits = ['days','hours','minutes','seconds'].map($);
+    const countdownSection = document.getElementById('cuenta');
+    const countdownStatus = $('countdownStatus');
+    let countdownTimer = null;
+    let countdownFinished = false;
+    function updateCountdown() {
+      const remainingMs = targetDate - Date.now();
+      const secondsLeft = Math.max(0, Math.ceil(remainingMs / 1000));
+      const values = [Math.floor(secondsLeft / 86400),
+        Math.floor((secondsLeft % 86400) / 3600),
+        Math.floor((secondsLeft % 3600) / 60), secondsLeft % 60];
+      digits.forEach((node, i) => {
+        const next = String(values[i]).padStart(2, '0');
+        if (node.textContent === next) return;
+        node.textContent = next;
+        if (!reduceMotion.matches && i === 3 && node.dataset.initialized === 'true') {
+          node.classList.remove('is-ticking');
+          void node.offsetWidth;
+          node.classList.add('is-ticking');
+        }
+        node.dataset.initialized = 'true';
+      });
+      countdownFinished = secondsLeft === 0;
+      if (countdownFinished) {
+        countdownStatus.textContent = '¡Nuestro gran día llegó!';
+        countdownSection.classList.add('is-celebrating');
+      } else {
+        countdownStatus.textContent = 'Falta cada vez menos para celebrar juntos';
+      }
+    }
+    function syncCountdown() {
+      if (countdownTimer !== null) clearTimeout(countdownTimer);
+      countdownTimer = null;
+      updateCountdown();
+      if (countdownFinished || document.hidden) return;
+      const delay = Math.max(80, 1000 - (Date.now() % 1000) + 25);
+      countdownTimer = window.setTimeout(syncCountdown, delay);
+    }
+    syncCountdown();
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) syncCountdown();
+      else if (countdownTimer !== null) {clearTimeout(countdownTimer);countdownTimer = null;}
+    });
+    window.addEventListener('pageshow',syncCountdown);
+    window.addEventListener('focus',syncCountdown);
+
+    // Secciones visibles desde el inicio: la animación solo aporta contexto.
+    if (!reduceMotion.matches && 'IntersectionObserver' in window) {
+      const motionObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-in-view');
+            motionObserver.unobserve(entry.target);
+          }
+        });
+      }, {rootMargin:'0px 0px -40px 0px', threshold:.07});
+      document.querySelectorAll('.reveal').forEach(el => motionObserver.observe(el));
+    }
+
+    // Indicador de lectura sin eventos de scroll costosos.
+    const readingBar = $('readingProgressBar');
+    let progressPending = false;
+    function renderReadingProgress() {
+      progressPending = false;
+      const range = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      const ratio = Math.max(0, Math.min(1, window.scrollY / range));
+      readingBar.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
+    }
+    function scheduleReadingProgress() {
+      if (progressPending) return;
+      progressPending = true;
+      requestAnimationFrame(renderReadingProgress);
+    }
+    window.addEventListener('scroll',scheduleReadingProgress,{passive:true});
+    window.addEventListener('resize',scheduleReadingProgress,{passive:true});
+    window.addEventListener('pageshow',scheduleReadingProgress);
+    scheduleReadingProgress();
+
+    // Un toque copia la dirección. Nunca se informa éxito si falla el portapapeles.
+    let copyFeedbackTimer = null;
+    $('copyAddressButton').addEventListener('click', async () => {
+      const feedback = $('copyAddressFeedback');
+      const address = CONFIG.direccion;
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(address);
+        } else {
+          const helper = document.createElement('textarea');
+          helper.value = address;
+          helper.style.cssText='position:fixed;left:-9999px;top:0';
+          document.body.appendChild(helper);
+          helper.focus();helper.select();
+          const copied = document.execCommand('copy');
+          helper.remove();
+          if (!copied) throw new Error('El navegador no permite copiar');
+        }
+        feedback.textContent = 'Dirección copiada';
+      } catch (err) {
+        feedback.textContent = 'No se pudo copiar. Puedes seleccionar la dirección de arriba.';
+      }
+      if (copyFeedbackTimer !== null) clearTimeout(copyFeedbackTimer);
+      copyFeedbackTimer = setTimeout(() => {feedback.textContent='';}, 4500);
+    });
+
+    // Enlaces oficiales; sin coordenadas usan búsqueda. Con coordenadas van al pin exacto.
+    const coord = CONFIG.coordenadas;
+    const validCoord = coord && Number.isFinite(coord.lat) && Number.isFinite(coord.lng)
+                     && Math.abs(coord.lat)<=90 && Math.abs(coord.lng)<=180;
+    const destination = validCoord ? coord.lat+','+coord.lng : CONFIG.direccion;
+    // Usar directamente el enlace compartido por los novios para no sustituir su punto de Google Maps.
+    $('googleMapLink').href = CONFIG.googleMapsUrl;
+    if (validCoord) $('venueMapFrame').src = 'https://maps.google.com/maps?q='+encodeURIComponent(destination)+'&hl=es&z=16&output=embed';
+    $('wazeMapLink').href = validCoord
+      ? 'https://waze.com/ul?ll='+encodeURIComponent(destination)+'&navigate=yes'
+      : 'https://waze.com/ul?q='+encodeURIComponent(CONFIG.direccion)+'&navigate=yes';
+    if (validCoord) document.querySelector('.muted-note').textContent = 'Google Maps y Waze apuntan al mismo punto. Confirma la entrada del local antes de iniciar la ruta.';
+
+    // Archivo compatible con calendarios que almacena solo la hora conocida de inicio.
+    function icsEscape(s) {return s.replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\n/g,'\\n');}
+    $('calendarButton').addEventListener('click', () => {
+      const stamp = new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
+      const lines = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Boda Juan Antonio y Adriana//ES',
+        'CALSCALE:GREGORIAN','BEGIN:VEVENT','UID:boda-juan-antonio-adriana-20261128@invitacion.local',
+        'DTSTAMP:'+stamp,'DTSTART:20261128T220000Z',
+        'SUMMARY:'+icsEscape('Matrimonio de Juan Antonio y Adriana'),
+        'LOCATION:'+icsEscape(CONFIG.direccion),
+        'DESCRIPTION:'+icsEscape('Inicio: 5:00 p. m. hora de Lima. Frente al grifo Pecsa. Google Maps: '+CONFIG.googleMapsUrl),
+        'URL:'+CONFIG.googleMapsUrl,
+        'END:VEVENT','END:VCALENDAR'];
+      const file = new Blob([lines.join('\r\n')+'\r\n'],{type:'text/calendar;charset=utf-8'});
+      const url = URL.createObjectURL(file);
+      const link = document.createElement('a');
+      link.href=url;link.download='boda-juan-antonio-y-adriana.ics';
+      document.body.appendChild(link);link.click();link.remove();
+      window.setTimeout(()=>URL.revokeObjectURL(url),1000);
+    });
+
+  })();
+  </script>
+</body>
+</html>
